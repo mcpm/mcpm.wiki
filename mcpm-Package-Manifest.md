@@ -62,4 +62,4 @@ A url of the package homepage. Example: `"homepage": "https://github.com/mcpm/mc
 
 ##  Custom fields
 
-You can specify any other fields for your own purposes. Any fields not described above will be safely ignored.
+You can specify any other fields in the manifest for your own purposes. Any fields not described above will be safely ignored.
