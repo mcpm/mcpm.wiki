@@ -5,3 +5,4 @@
 - [ ] Install from an HTTP(S) link to a zip
 - [ ] Install from a GitHub release
 - [ ] Autoselect a GitHub release
+- [ ] Dependencies
