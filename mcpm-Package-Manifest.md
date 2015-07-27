@@ -1,0 +1,45 @@
+## TL;DR
+
+`mcpm-package.json` looks like this:
+
+```json5
+{
+  "name": "example-mod",
+  "version": "0.1.0",
+  "mc": "1.8",
+  "install_file_list": {
+    // to (inside .minecraft): from (inside package)
+    "mods/1.8/example-mod": "example-mod.litemod",
+    "config/example-mod": "config/*.json"
+  }
+}
+```
+
+## Required fields
+
+#### `name`
+
+The name of your package. Can be any non-empty string, but please make sure that it's **unique**. Best practice: `"<author>/<name>"`, e.g. `"mcpm/mcpm"`.
+
+#### `version`
+
+The current version of the package. Should be a valid [semantic version](http://semver.org/).
+
+#### `mc`
+
+The compatible Minecraft versions range. Examples: `"1.8"`, `"~1.7.2"`, `">= 1.7.3 <= 1.7.5, 1.7.10"`. Will be parsed using [node-semver](https://github.com/npm/node-semver#ranges).
+
+#### `install_*`
+
+You should specify at least one of the following fields:
+
+  - **`install_file_list`** - a list of files to copy to the `.minecraft` folder. See the example above. You can use:
+    - globs - `"dest": "config/*"` will copy files and folders from `config`. More magic: [globs specification](https://github.com/isaacs/node-glob#glob-primer).
+    - lists - `"dest": [ "foo.json", "bar.json" ]` - will process each item separately, so you can use globs in lists.
+    - dots - `"./dest": "./foo/../foo/./file.json"` - will be normalized to `"dest": "foo/file.json"`. It's OK to have a generated manifest with weird paths, we will normalize them for you.
+
+  - **`install_executable`** - a file to execute during installation. It will have cwd set to the package folder. It will also be provided with the following environment variables:
+    - `MCPM` - will be equal to 1.
+    - `PATH_TO_MINECRAFT` - will contain an OS-specific absolute path to the `.minecraft` folder.
+
+You can specify both of these fields. In that case, `install_file_list` will be processed first. After all the files have been successfully copied, the `install_executable` file will be called.
