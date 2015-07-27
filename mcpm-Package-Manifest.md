@@ -15,6 +15,12 @@
 }
 ```
 
+## About the manifest
+
+To create an mcpm package, create a `mcpm-package.json` file inside any folder. Fill it with a valid manifest, and voila!
+
+The manifest file is considered valid if it contains valid JSON, and all the required manifest fields have valid values.
+
 ## Required fields
 
 #### `name`
@@ -43,3 +49,17 @@ You should specify at least one of the following fields:
     - `PATH_TO_MINECRAFT` - will contain an OS-specific absolute path to the `.minecraft` folder.
 
 You can specify both of these fields. In that case, `install_file_list` will be processed first. After all the files have been successfully copied, the `install_executable` file will be called.
+
+## Optional fields
+
+#### `description`
+
+A short package description. Example: `"description": "Minecraft Package Manager"`.
+
+#### `homepage`
+
+A url of the package homepage. Example: `"homepage": "https://github.com/mcpm/mcpm"`.
+
+##  Custom fields
+
+You can specify any other fields for your own purposes. Any fields not described above will be safely ignored.
