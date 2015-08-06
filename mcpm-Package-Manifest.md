@@ -25,7 +25,7 @@ The manifest file is considered valid if it contains valid JSON, and all the req
 
 #### `name`
 
-The name of your package. Can be any non-empty string, but please make sure that it's **unique**. Best practice: `"<author>/<name>"`, e.g. `"mcpm/mcpm"`.
+The name of your package. Can contain `A-Z`, `0-9`, `_`, `-`. Must start and end on a letter. Make sure that it's **unique** and short.
 
 #### `version`
 
