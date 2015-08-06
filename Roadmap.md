@@ -1,7 +1,8 @@
 - [x] `mcpm` CLI command
 - [x] Install from a folder
 - [x] Install from a zip
-- [ ] Add a zip to cache before installing
+- [x] Add a zip to cache before installing
+- [ ] Install from cache
 - [ ] Install from an HTTP(S) link to a zip
 - [ ] Install from a GitHub release
 - [ ] Autoselect a GitHub release
