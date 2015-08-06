@@ -25,7 +25,7 @@ The manifest file is considered valid if it contains valid JSON, and all the req
 
 #### `name`
 
-The name of your package. Can contain `A-Z`, `0-9`, `_`, `-`. Must start and end on a letter. Make sure that it's **unique** and short. Package names are case-sensitive.
+The name of your package. Can contain `A-Z`, `0-9`, `_`, `-`. Must start and end on a letter. Make sure that it's **unique**. Package names are case-sensitive.
 
 #### `version`
 
