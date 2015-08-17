@@ -2,7 +2,7 @@
 - [x] Install from a folder
 - [x] Install from a zip
 - [x] Add a zip to cache before installing
-- [ ] Install from cache
+- [x] Install from cache
 - [ ] Install from an HTTP(S) link to a zip
 - [ ] ~~Install from a GitHub release~~ - apparently, GitHub is not a file hosting. Who would've thought!
 - [ ] Install from the [mcpm registry](https://github.com/mcpm/registry)
