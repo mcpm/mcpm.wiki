@@ -4,7 +4,7 @@
 - [x] Add a zip to cache before installing
 - [x] Install from cache
 - [ ] Install from an HTTP(S) link to a zip
-- [ ] ~~Install from a GitHub release~~ - apparently, GitHub is not a file hosting. Who would've thought!
+- [x] ~~Install from a GitHub release~~ - apparently, GitHub is not a file hosting. Who would've thought!
 - [ ] Install from the [mcpm registry](https://github.com/mcpm/registry)
 - [ ] Dependencies
 - [ ] Uninstall a package if possible
