@@ -6,9 +6,6 @@ SIMPLE
 if (from zip)
   unzip to a temp folder
 
-if (! from cache)
-  validate manifest
-
 copy install_file_list
 
 call install_executable
