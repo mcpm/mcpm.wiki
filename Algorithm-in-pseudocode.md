@@ -6,6 +6,8 @@ SIMPLE
 if (from zip)
   unzip to a temp folder
 
+validate manifest
+
 copy install_file_list
 
 call install_executable
