@@ -44,9 +44,10 @@ You should specify at least one of the following fields:
     - dots - `"./dest": "./foo/../foo/file.json"` - will be normalized to `"dest": "foo/file.json"`. It's OK to have a generated manifest with weird paths, we will normalize them for you. No, smarty-pants, you can't use paths _outside_ of your package or outside of `.minecraft`.
     - lists - `"dest": [ "foo.json", "bar.json" ]` - each item will be processed separately, so you can use globs and dots in lists too.
 
-  - **`install_executable`** - a file to execute during installation. It will have cwd set to the package folder. It will also be provided with the following environment variables:
+  - **`install_command`** - a command to execute during installation. It will have cwd set to the package folder. It will also be provided with the following environment variables:
     - `MCPM` - will be equal to 1.
     - `PATH_TO_MINECRAFT` - will contain an OS-specific absolute path to the `.minecraft` folder.
+    - All standard env variables available in the system (`PATH`, etc.).
 
 You can specify both of these fields. In that case, `install_file_list` will be processed first. After all the files have been successfully copied, the `install_executable` file will be called.
 
