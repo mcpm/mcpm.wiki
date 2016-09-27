@@ -4,7 +4,6 @@
 - [x] Install from an HTTP(S) link to a zip
 - [x] Support Forge mods
 - [x] Support LiteLoader mods
-- [ ] Add a remote zip to cache before installing
 - [ ] Install from cache
 - [ ] Install from a GitHub release
 - [ ] Install from the [mcpm registry](https://github.com/mcpm/registry)
