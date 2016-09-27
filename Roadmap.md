@@ -1,10 +1,10 @@
 - [x] `mcpm` CLI command
 - [x] Install from a folder
 - [x] Install from a zip
-- [x] Add a zip to cache before installing
-- [x] Install from cache
-- [ ] Install from an HTTP(S) link to a zip
-- [x] ~~Install from a GitHub release~~ - apparently, GitHub is not a file hosting. Who would've thought!
+- [x] Install from an HTTP(S) link to a zip
+- [ ] Add a remote zip to cache before installing
+- [ ] Install from cache
+- [ ] Install from a GitHub release
 - [ ] Install from the [mcpm registry](https://github.com/mcpm/registry)
-- [ ] Dependencies
+- [ ] Handle dependencies
 - [ ] Uninstall a package if possible
